@@ -27,7 +27,7 @@ Avg. requests per second over 5 runs: **9268.74**
 
 Perfect Server HTTP serving mustache file
 ------------------------------------
-Avg. requests per second over 5 runs: **4162.782**
+Avg. requests per second over 5 runs: **4162.78**
 
 Perfect Server FastCGI through Apache 2.4 and mod_perfect serving mustache file
 ------------------------------------
