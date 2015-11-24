@@ -6,7 +6,7 @@ The goal of these tests are to get a general picture of the IO performance of Pe
 2. Apache serving static files in order to compare with Perfect Server HTTP
 3. Apache with mod_perfect connecting to Perfect Server FastCGI serving a simple "do nothing" mustache template file.
 
-All tests were done with Apache Bench (ab). Server and client were on different machines which were connected directly to each other via ethernet cable. Each test was performed 5 times and the results were averaged. Also included is the full ab output for a test which was indicative of the overall performance.
+All tests were done with Apache Bench (ab). Server and client were on different machines which were connected directly to each other via ethernet cable. Each test was performed 5 times and the results were averaged. Also included is the full ab output for a test which was indicative of the overall performance. The tests were run with -n 3000 -c 20; 3000 requests with a concurrency level of 20.
 
 Server
 -------
