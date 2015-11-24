@@ -3,7 +3,7 @@ These benchmarks were performed with the code as of Nov 24, 2015.
 The goal of these tests are to get a general picture of the IO performance of Perfect Server in the following scenarios:
 
 1. Perfect Server HTTP serving static files.
-2. Apache serving static files in order to compare with Perfect Server HTTP
+2. Apache serving static files in order to compare with Perfect Server HTTP.
 3. Perfect Server HTTP serving a simple "do nothing" mustache template file.
 4. Apache with mod_perfect connecting to Perfect Server FastCGI serving a simple "do nothing" mustache template file.
 
