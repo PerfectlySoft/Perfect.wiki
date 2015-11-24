@@ -4,7 +4,8 @@ The goal of these tests are to get a general picture of the IO performance of Pe
 
 1. Perfect Server HTTP serving static files.
 2. Apache serving static files in order to compare with Perfect Server HTTP
-3. Apache with mod_perfect connecting to Perfect Server FastCGI serving a simple "do nothing" mustache template file.
+3. Perfect Server HTTP serving a simple "do nothing" mustache template file.
+4. Apache with mod_perfect connecting to Perfect Server FastCGI serving a simple "do nothing" mustache template file.
 
 All tests were done with Apache Bench (ab). Server and client were on different machines which were connected directly to each other via ethernet cable. Each test was performed 5 times and the results were averaged. Also included is the full ab output for a test which was indicative of the overall performance. The tests were run with -n 3000 -c 20; 3000 requests with a concurrency level of 20.
 
@@ -24,7 +25,11 @@ Apache 2.4
 ------------------------------------
 Avg. requests per second over 5 runs: **9268.74**
 
-Perfect Server FastCGI through Apache 2.4 and mod_perfect
+Perfect Server HTTP serving mustache file
+------------------------------------
+Avg. requests per second over 5 runs: **4162.782**
+
+Perfect Server FastCGI through Apache 2.4 and mod_perfect serving mustache file
 ------------------------------------
 Avg. requests per second over 5 runs: **2449.42**
 
@@ -146,8 +151,64 @@ Apache 2.4
 	  99%      3
 	 100%      5 (longest request)
 
+Perfect Server HTTP serving mustache
+------------------------------------
+	$ ab -n 3000 -c 20 http://169.254.106.117:8181/test.mustache
+	This is ApacheBench, Version 2.3 <$Revision: 1663405 $>
+	Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+	Licensed to The Apache Software Foundation, http://www.apache.org/
+	
+	Benchmarking 169.254.106.117 (be patient)
+	Completed 300 requests
+	Completed 600 requests
+	Completed 900 requests
+	Completed 1200 requests
+	Completed 1500 requests
+	Completed 1800 requests
+	Completed 2100 requests
+	Completed 2400 requests
+	Completed 2700 requests
+	Completed 3000 requests
+	Finished 3000 requests
+	
+	
+	Server Software:        
+	Server Hostname:        169.254.106.117
+	Server Port:            8181
+	
+	Document Path:          /test.mustache
+	Document Length:        2050 bytes
+	
+	Concurrency Level:      20
+	Time taken for tests:   0.722 seconds
+	Complete requests:      3000
+	Failed requests:        0
+	Total transferred:      6273000 bytes
+	HTML transferred:       6150000 bytes
+	Requests per second:    4153.71 [#/sec] (mean)
+	Time per request:       4.815 [ms] (mean)
+	Time per request:       0.241 [ms] (mean, across all concurrent requests)
+	Transfer rate:          8481.84 [Kbytes/sec] received
+	
+	Connection Times (ms)
+				  min  mean[+/-sd] median   max
+	Connect:        0    0   0.1      0       2
+	Processing:     2    4   0.9      4      13
+	Waiting:        2    4   0.9      4      13
+	Total:          3    5   0.9      5      13
+	
+	Percentage of the requests served within a certain time (ms)
+	  50%      5
+	  66%      5
+	  75%      5
+	  80%      5
+	  90%      6
+	  95%      6
+	  98%      7
+	  99%      8
+	 100%     13 (longest request)
 
-Perfect Server FastCGI through Apache 2.4 and mod_perfect
+Perfect Server FastCGI through Apache 2.4 and mod_perfect serving mustache
 ------------------------------------
 	$ ab -n 3000 -c 20 http://169.254.106.117/test.mustache
 	This is ApacheBench, Version 2.3 <$Revision: 1663405 $>
