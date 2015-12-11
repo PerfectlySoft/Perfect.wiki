@@ -1,7 +1,7 @@
 # Perfect Roadmap
 The roadmap outlines the areas where we intend to invest our development efforts. This is a malleable list and we will be adding, removing or altering these items as priorities change.
 
-Items here are not listed in any particular order.
+Items here are not currently listed in any particular order.
 
 ## URL Routing
 * Purpose:
