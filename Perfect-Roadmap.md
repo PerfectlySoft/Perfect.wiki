@@ -36,3 +36,9 @@ Items here are not currently listed in any particular order.
 	* Provide robust logging framework for auditing or troubleshooting purposes
 * Features:
 	* Producer, consumer abstracted model lets output be redirected (for example, could direct to syslog)
+
+## Documentation
+* Purpose:
+	* Documentation
+* Features:
+	* Documentation
