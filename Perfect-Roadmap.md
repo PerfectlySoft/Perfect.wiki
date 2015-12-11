@@ -16,7 +16,7 @@ Items here are not listed in any particular order.
 	* Output caching; time based
 
 ## ORM
-*Purpose:
+* Purpose:
 	* Provide database independent abstraction for persistent models
 * Features:
 	* Class generator generates swift (and possibly javascript) classes/files based on database tables
