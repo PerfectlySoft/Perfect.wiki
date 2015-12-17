@@ -3,17 +3,23 @@ The roadmap outlines the areas where we intend to invest our development efforts
 
 Items here are not currently listed in any particular order.
 
-## URL Routing
+## URL Routing (most support for this was added 2015-12-16)
 * Purpose:
 	* Provide loose coupling of URL paths to handlers
 * Features:
 	* Hierarchical URL routing to specific Swift classes
 	* Support for virtual files
-	* Template specifiers
+	* Template specifiers (not complete)
 	* Optional; server can operate without using this system
 	* Supports binding variables in paths
-	* Supports URL validation during routing process
-	* Output caching; time based
+	* Supports URL variable validation during routing process (not complete)
+	* Output caching; time based (not complete)
+
+## Swift Package Manager Support
+* Purpose:
+	* Streamline and simplify the build process
+* Features:
+	* Note that currently SPM does not support dynamic libraries, instead building everything as a monolithic executable. Perfect relies on dynamic libraries and so we await this support.
 
 ## ORM
 * Purpose:
