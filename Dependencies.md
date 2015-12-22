@@ -7,5 +7,7 @@ What follows is a list of uncommon open source projects we link against in Perfe
 * libmongoc
 * libpq (PostgreSQL)
 * libmysqlclient
+* OpenSSL
+* Apache
 
 If you are developing your own builds, please consider them accordingly.
