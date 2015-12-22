@@ -7,7 +7,7 @@ What follows is a list of uncommon open source projects we link against in Perfe
 | cURL               	| ~MIT/X        	| http://curl.haxx.se/docs/copyright.html                                   	|
 | SQLite3            	| Public Domain 	| https://www.sqlite.org/copyright.html                                     	|
 | libmongoc          	| Apache        	| http://www.apache.org/licenses/LICENSE-2.0                                	|
-| libpq (PostgreSQL) 	| ~BSD/MIT      	| https://wiki.postgresql.org/wiki/FAQ#What_is_the_license_of_PostgreSQL.3F 	|
+| libpq (PostgreSQL) 	| ~BSD/MIT      	| https://wiki.postgresql.org/wiki/FAQ 	|
 | libmysqlclient     	| GPL 2         	|                                                                           	|
 | OpenSSL            	| ~BSD          	| https://www.openssl.org/source/license.html                               	|
 | Apache             	| Apache        	| http://www.apache.org/licenses/LICENSE-2.0                                	|
