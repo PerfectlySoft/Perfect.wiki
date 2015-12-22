@@ -12,4 +12,4 @@ What follows is a list of uncommon open source projects we link against in Perfe
 | OpenSSL            	| ~BSD          	| https://www.openssl.org/source/license.html                               	|
 | Apache             	| Apache        	| http://www.apache.org/licenses/LICENSE-2.0                                	|
 
-If you are developing your own builds, please consider them accordingly.
+If you are developing your own builds, please consider the appropriate licences accordingly.
