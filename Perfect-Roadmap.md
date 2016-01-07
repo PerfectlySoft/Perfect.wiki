@@ -3,17 +3,11 @@ The roadmap outlines the areas where we intend to invest our development efforts
 
 Items here are not currently listed in any particular order.
 
-## URL Routing (most support for this was added 2015-12-16)
+## Log Manager
 * Purpose:
-	* Provide loose coupling of URL paths to handlers
+	* Provide robust logging framework for auditing or troubleshooting purposes
 * Features:
-	* Hierarchical URL routing to specific Swift classes
-	* Support for virtual files
-	* Template specifiers (not complete)
-	* Optional; server can operate without using this system
-	* Supports binding variables in paths
-	* Supports URL variable validation during routing process (not complete)
-	* Output caching; time based (not complete)
+	* Producer, consumer abstracted model lets output be redirected (for example, could direct to syslog)
 
 ## Swift Package Manager Support
 * Purpose:
@@ -31,20 +25,26 @@ Items here are not currently listed in any particular order.
 	* Client-side drivers use JSON based object serialization based on generated classes
 	* JSON endpoints receive client-side CRUD requests, validate, provide authentication & security
 
-## WebSockets
-* Purpose:
-	* Provide support for the WebSockets protocol in Perfect Server
-* Features:
-	* Can co-exist within Perfect Server FCGI or HTTP
-
-## Log Manager
-* Purpose:
-	* Provide robust logging framework for auditing or troubleshooting purposes
-* Features:
-	* Producer, consumer abstracted model lets output be redirected (for example, could direct to syslog)
-
 ## Documentation
 * Purpose:
 	* Documentation
 * Features:
 	* Documentation
+
+## WebSockets (support for this was added 2016-01-07)
+* Purpose:
+	* Provide support for the WebSockets protocol in Perfect Server
+* Features:
+	* Can co-exist within Perfect Server FCGI or HTTP
+
+## URL Routing (support for this was added 2015-12-16)
+* Purpose:
+	* Provide loose coupling of URL paths to handlers
+* Features:
+	* Hierarchical URL routing to specific Swift classes
+	* Support for virtual files
+	* Template specifiers (not complete)
+	* Optional; server can operate without using this system
+	* Supports binding variables in paths
+	* Supports URL variable validation during routing process (not complete)
+	* Output caching; time based (not complete)
