@@ -9,11 +9,17 @@ Items here are not currently listed in any particular order.
 * Features:
 	* Producer, consumer abstracted model lets output be redirected (for example, could direct to syslog)
 
-## Swift Package Manager Support
+## Additional Database Support
 * Purpose:
-	* Streamline and simplify the build process
+	* Provide connectivity for ODBC and Oracle databases
 * Features:
-	* Note that currently SPM does not support dynamic libraries, instead building everything as a monolithic executable. Perfect relies on dynamic libraries and so we await this support.
+	* Simplify/Swiftify the native ODBC and Oracle APIs
+
+## NGINX Connector
+* Purpose:
+	* Provide connectivity for the NGINX web server.
+* Features:
+	* FastCGI connectivity.
 
 ## ORM
 * Purpose:
@@ -30,6 +36,12 @@ Items here are not currently listed in any particular order.
 	* Documentation
 * Features:
 	* Documentation
+
+## Swift Package Manager Support
+* Purpose:
+	* Streamline and simplify the build process
+* Features:
+	* Note that currently SPM does not support dynamic libraries, instead building everything as a monolithic executable. Perfect relies on dynamic libraries and so we await this support.
 
 ## WebSockets (support for this was added 2016-01-07)
 * Purpose:
