@@ -1,6 +1,6 @@
 What follows is a list of uncommon open source projects we link against in Perfect.
 
-| Dependency         	| Lisence       	| Link to Lisence                                                           	|
+| Dependency         	| License       	| Link to License                                                           	|
 |--------------------	|---------------	|---------------------------------------------------------------------------	|
 | libevent           	| BSD           	| http://libevent.org/LICENSE.txt                                           	|
 | ICU                	| (Permissive)  	| http://source.icu-project.org/repos/icu/icu/trunk/license.html            	|
