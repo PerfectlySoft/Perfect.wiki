@@ -7,5 +7,6 @@ While you can certainly deploy your server program on your very own equipment, i
 * [Heroku](https://www.heroku.com)
     * [Buildpack](https://github.com/PerfectlySoft/Perfect-Heroku-Buildpack)
     * [Example](https://github.com/PerfectlySoft/Perfect-Heroku-Buildpack-Example)
+    * [Steps](https://github.com/PerfectlySoft/Perfect/wiki/Deploying-with-Heroku)
 * [Docker](https://www.docker.com)
     * [Ubuntu 15.10 image](https://hub.docker.com/r/perfectlysoft/ubuntu/)
