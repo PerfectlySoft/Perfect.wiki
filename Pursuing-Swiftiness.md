@@ -22,6 +22,8 @@ imperative code to functional code (use of higher-order functions)
 
 primarily reference types to primarily value types (struct over class where possible)
 
+"To Struct, or not to Struct". When should Perfect use a struct over a class over a tuple? What criteria might one use to decide whether a struct is appropriate or not in a server environment?
+
 ### Mutability
 
 mutability to immutability (let by default, var only if necessary)
