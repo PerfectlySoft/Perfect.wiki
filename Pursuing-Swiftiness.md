@@ -2,6 +2,14 @@ Our goal, quite simply, is to make this project... Perfect. As part of this goal
 
 Immediately, our community has suggested some potential improvements. We are cataloguing each, and then will strive to articulate the best practise and then dig through the codebase to ensure these styles are being met.
 
+### Modularity
+
+Perfect should be more modular, not one huge package.
+
+### SPM integration
+
+Perfect should be broken into appropriate sections so that it can be used with the Swift Package Manager.
+
 ### Inheritance
 
 inheritance to composition (class -> protocol with extensions, final attribute used by default)
