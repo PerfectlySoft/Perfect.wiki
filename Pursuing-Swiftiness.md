@@ -2,18 +2,18 @@ Our goal, quite simply, is to make this project... Perfect. As part of this goal
 
 Immediately, our community has suggested some potential improvements. We are cataloguing each, and then will strive to articulate the best practise and then dig through the codebase to ensure these styles are being met.
 
-## Inheritance
+### Inheritance
 
 inheritance to composition (class -> protocol with extensions, final attribute used by default)
 
-## High-Order Functions
+### High-Order Functions
 
 imperative code to functional code (use of higher-order functions)
 
-## Structs over Classes
+### Structs over Classes
 
 primarily reference types to primarily value types (struct over class where possible)
 
-## Mutability
+### Mutability
 
 mutability to immutability (let by default, var only if necessary)
