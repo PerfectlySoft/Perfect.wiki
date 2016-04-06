@@ -24,6 +24,8 @@ primarily reference types to primarily value types (struct over class where poss
 
 "To Struct, or not to Struct". When should Perfect use a struct over a class over a tuple? What criteria might one use to decide whether a struct is appropriate or not in a server environment?
 
+Does Perfect use classes in more places than it should? (Does this feel like Obj-C, or is it appropriately used?) Would this help Perfect feel more native to Swift?
+
 ### Mutability
 
 mutability to immutability (let by default, var only if necessary)
