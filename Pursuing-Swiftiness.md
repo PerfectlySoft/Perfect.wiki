@@ -1,0 +1,19 @@
+Our goal, quite simply, is to make this project... Perfect. As part of this goal, we want to ensure our methodologies match the spirit of the Swift language as closely as possible. Ergo, this document will be the start of a best practises guide and style guide for future Perfect 
+
+Immediately, our community has suggested some potential improvements. We are cataloguing each, and then will strive to articulate the best practise and then dig through the codebase to ensure these styles are being met.
+
+## Inheritance
+
+inheritance to composition (class -> protocol with extensions, final attribute used by default)
+
+## High-Order Functions
+
+imperative code to functional code (use of higher-order functions)
+
+## Structs over Classes
+
+primarily reference types to primarily value types (struct over class where possible)
+
+## Mutability
+
+mutability to immutability (let by default, var only if necessary)
