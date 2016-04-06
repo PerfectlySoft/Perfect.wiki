@@ -4,7 +4,7 @@ Immediately, our community has suggested some potential improvements. We are cat
 
 ### Modularity
 
-Perfect should be more modular, not one huge package.
+Perfect should be more modular, not one huge package. Right now, Perfect is one large package, and difficult to use or break apart. Each major section should be independent, with a core library at the centre.
 
 ### SPM integration
 
