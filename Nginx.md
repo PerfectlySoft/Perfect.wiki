@@ -34,8 +34,12 @@ Nginx can be configured to work with the Perfect Server FastCGI program!  Let's 
       }
     EOF
     ```
-1. Restart Nginx or instruct it to reload its configuration
-1. Start the Perfect Server FastCGI program:
+1. Restart Nginx or instruct it to reload its configuration:
+
+    ```
+    service nginx restart
+    ```
+1. Start the Perfect Server FastCGI program (it needs to've been 'make install'ed):
 
     ```
     perfectserverfcgi
