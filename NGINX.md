@@ -4,7 +4,7 @@ NGINX can be configured to work with the Perfect Server FastCGI program!  Let's 
 
     ```
     mkdir /var/www/my_app/
-    cd /var/www/my_app
+    cd /var/www/my_app/
     ```
 1. Create some directories for Perfect Server to work with:
 
