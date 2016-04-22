@@ -4,13 +4,14 @@ Nginx can be configured to work with the Perfect Server FastCGI program!  Let's 
  `mkdir /var/www/my_app/`  
  `cd /var/www/my_app`
 1. Create some directories for Perfect Server to work with:  
- `mkdir PerfectLibraries/`  
- `mkdir webroot/`
+    ```
+    mkdir PerfectLibraries/
+    mkdir webroot/
+    ```
 1. Copy the compiled Tap Tracker example (see its read-me[1]) into your application's directory:  
  `cp /usr/src/perfect/Examples/Tap\ Tracker/TapTrackerServer.so PerfectLibraries/`  
  `cp /usr/src/perfect/Examples/Tap\ Tracker/TapTracker.mustache webroot/`  
 1. Configure Nginx for your application:  
- ```  
  `cat << EOF > /etc/nginx/conf.d/my_app.conf`  
  `server {`  
  `    listen 80;`  
@@ -23,7 +24,6 @@ Nginx can be configured to work with the Perfect Server FastCGI program!  Let's 
  `      }`  
  `  }`  
  `EOF`
- ```
 1. Restart Nginx or instruct it to reload its configuration
 1. Start the Perfect Server FastCGI program:  
  `perfectserverfcgi`
