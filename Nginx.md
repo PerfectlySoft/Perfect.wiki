@@ -3,7 +3,8 @@ Nginx can be configured to work with the Perfect Server FastCGI program!  Let's 
 1. Create a top-level directory for your application:  
  `mkdir /var/www/my_app/`  
  `cd /var/www/my_app`
-1. Create some directories for Perfect Server to work with:  
+1. Create some directories for Perfect Server to work with:
+
     ```
     mkdir PerfectLibraries/
     mkdir webroot/
