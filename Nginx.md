@@ -39,7 +39,7 @@ Nginx can be configured to work with the Perfect Server FastCGI program!  Let's 
     ```
     service nginx restart
     ```
-1. Start the Perfect Server FastCGI program (it needs to've been 'make install'ed):
+1. Start the Perfect Server FastCGI program (it needs to've been `make install`ed):
 
     ```
     perfectserverfcgi
