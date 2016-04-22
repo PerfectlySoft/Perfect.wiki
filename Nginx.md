@@ -10,6 +10,7 @@ Nginx can be configured to work with the Perfect Server FastCGI program!  Let's 
  `cp /usr/src/perfect/Examples/Tap\ Tracker/TapTrackerServer.so PerfectLibraries/`  
  `cp /usr/src/perfect/Examples/Tap\ Tracker/TapTracker.mustache webroot/`  
 1. Configure Nginx for your application:  
+```  
  `cat << EOF > /etc/nginx/conf.d/my_app.conf`  
  `server {`  
  `    listen 80;`  
@@ -21,7 +22,8 @@ Nginx can be configured to work with the Perfect Server FastCGI program!  Let's 
  `        fastcgi_pass unix:/var/www/my_app/perfect.fastcgi.sock;`  
  `      }`  
  `  }`  
- `EOF
+ `EOF`
+```
 1. Restart Nginx or instruct it to reload its configuration
 1. Start the Perfect Server FastCGI program:  
  `perfectserverfcgi`
