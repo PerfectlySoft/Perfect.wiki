@@ -3,23 +3,11 @@ The roadmap outlines the areas where we intend to invest our development efforts
 
 Items here are not currently listed in any particular order.
 
-## Log Manager
-* Purpose:
-	* Provide robust logging framework for auditing or troubleshooting purposes
-* Features:
-	* Producer, consumer abstracted model lets output be redirected (for example, could direct to syslog)
-
 ## Additional Database Support
 * Purpose:
 	* Provide connectivity for ODBC and Oracle databases
 * Features:
 	* Simplify/Swiftify the native ODBC and Oracle APIs
-
-## NGINX Connector
-* Purpose:
-	* Provide connectivity for the NGINX web server.
-* Features:
-	* FastCGI connectivity.
 
 ## ORM
 * Purpose:
@@ -37,7 +25,19 @@ Items here are not currently listed in any particular order.
 * Features:
 	* Documentation
 
-## Swift Package Manager Support
+## Log Manager (better logging support, including syslog, was added 2016-07)
+* Purpose:
+	* Provide robust logging framework for auditing or troubleshooting purposes
+* Features:
+	* Producer, consumer abstracted model lets output be redirected (for example, could direct to syslog)
+
+## NGINX Connector (FastCGI connector has been tested and works with with NGINX)
+* Purpose:
+	* Provide connectivity for the NGINX web server.
+* Features:
+	* FastCGI connectivity.
+
+## Swift Package Manager Support (support for this was added in 2016)
 * Purpose:
 	* Streamline and simplify the build process
 * Features:
