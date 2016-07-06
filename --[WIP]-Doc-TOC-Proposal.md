@@ -1,0 +1,37 @@
+Perfect Docs TOC
+
+- Introduction
+- Quick Start
+- Repository Layout
+- Building with Swift Package Manager
+- Handling Requests
+    - Routing
+    - HTTPRequest
+    - HTTPResponse
+    - JSON
+    - Mustache
+        - mustacheRequest()
+    - Static File Content
+        - StaticFileHandler
+    - Multipart Form Data
+- Utilities
+    - Bytes
+    - File
+    - Dir
+    - UUID
+    - SysProcess
+    - Log
+    - CURL
+- Database Connectors
+    - SQLite
+    - MySQL
+    - PostgreSQL
+    - MongoDB
+    - Redis
+- WebSockets
+    - WebSocketHandler
+- iOS Notifications
+    - NotificationPusher
+- Examples
+    - - show example stuff in a task-oriented manner
+- Deployment
