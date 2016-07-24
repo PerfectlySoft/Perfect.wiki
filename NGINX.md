@@ -12,7 +12,7 @@ NGINX can be configured to work with the Perfect Server FastCGI program!  Let's 
     mkdir PerfectLibraries/
     mkdir webroot/
     ```
-1. Copy the compiled Tap Tracker example (see its read-me[1]) into your application's directory:
+1. Copy the compiled [Tap Tracker example][1] (see its read-me) into your application's directory:
 
     ```
     cp /usr/src/perfect/Examples/Tap\ Tracker/TapTrackerServer.so PerfectLibraries/
@@ -44,7 +44,7 @@ NGINX can be configured to work with the Perfect Server FastCGI program!  Let's 
     ```
     perfectserverfcgi
     ```
-1. And now you should be able to visit your application!:  
+1. And now you should be able to visit your application:  
 http://my-hostname.tld/TapTracker
 
-[1] https://github.com/PerfectlySoft/Perfect/tree/release-1.0/Examples/Tap%20Tracker
+[1]: https://github.com/PerfectlySoft/Perfect/tree/release-1.0/Examples/Tap%20Tracker
