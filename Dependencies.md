@@ -1,17 +1,12 @@
-### Swift 3.0
+###Compatibility with Swift
 
-**The master branch of this project currently compiles with the July 25th Swift toolchain.**
-
-**Important:** On OS X you must set the Xcode command line tools preference as follows:
-![Xcode Prefs](http://www.perfect.org/docs/assets/xcode_prefs.png) 
-
-If you do not do this you will experience compile time errors when using SPM on the command line.
+This project works only with the Swift 3.0 toolchain available with Xcode 8.0+ or on Linux via [Swift.org](http://swift.org/).
 
 If you are still having build problems with any of the code in our repositories, try doing a clean build with Swift Package Manager by typing:
 
 ```swift build --clean=dist ; swift build```
 
-Ensure you have properly installed a Swift 3.0 toolchain from [Swift.org](https://swift.org/getting-started/). In the terminal, typing:
+Ensure you have properly installed a Swift 3.0 toolchain through Xcode 8.0 or from [Swift.org](https://swift.org/getting-started/). In the terminal, typing:
 
 ```
 swift --version
@@ -22,20 +17,6 @@ should produce something like the following:
 ```
 Apple Swift version 3.0-dev (LLVM dffa09ffd8, Clang 9f0d189820, Swift 1c720b8f84)
 Target: x86_64-apple-macosx10.9
-```
-
-### OS X
-Perfect relies on [Home Brew](http://brew.sh) for installing dependencies on OS X. This is currently limited to OpenSSL. To install Home Brew, in the Terminal, type:
-
-```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-
-To install OpenSSL:
-
-```
-brew install openssl
-brew link openssl --force
 ```
 
 ### Linux
